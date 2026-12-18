@@ -72,15 +72,22 @@ The project follows a full analytics workflow:
 | Random Forest          | 97%       | 76%    | 85%      |
 | XGBoost                | 89%       | 83%    | 86%      |
 
+
  - Logistic Regression
+
+
    ![](visualisations/logistic_regression_model_CM.PNG)
 
-   
+
  - Random Forest
+
+
    ![](visualisations/random_forest_CM.PNG)
 
-   
+
  - XGBoost
+
+
    ![](visualisations/xgboost_CM.PNG)
 
 ---
