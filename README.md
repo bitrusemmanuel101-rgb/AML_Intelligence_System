@@ -48,6 +48,8 @@ The project follows a full analytics workflow:
    - Logistic Regression
    - Random Forest
    - XGBoost
+  
+
 
 5. **Model Evaluation**  
    Evaluated models using metrics that matter in compliance settings:
@@ -59,6 +61,7 @@ The project follows a full analytics workflow:
 6. **Visualization**  
    Prepared outputs suitable for executive and compliance reporting in Power BI.
 
+![AML Intelligence Dashboard](visualisations/aml_intelligence_system_dashboard.png)
 ---
 
 ## Model Performance
@@ -68,6 +71,13 @@ The project follows a full analytics workflow:
 | Logistic Regression    | 97%       | 80%    | 88%      |
 | Random Forest          | 97%       | 76%    | 85%      |
 | XGBoost                | 89%       | 83%    | 86%      |
+
+  - Logistic Regression
+   ![](visualisations/logistic_regression_model_CM.PNG)
+   - Random Forest
+   ![](visualisations/random_forest_CM.PNG)
+   - XGBoost
+   ![](visualisations/xgboost_CM.PNG)
 
 ---
 
