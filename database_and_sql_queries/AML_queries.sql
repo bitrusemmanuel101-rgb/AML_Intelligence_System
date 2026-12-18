@@ -1,4 +1,5 @@
 
+
 -- Query 1: Top 10 Highest Risk Customers
 SELECT  
     Customer_Name,
@@ -133,7 +134,7 @@ ORDER BY
 
 
 
--- Peak suspicious hours
+--Query 7: Peak suspicious hours
 SELECT 
     SUBSTR(Transaction_Time, 1, 2) AS Hour,
     COUNT(*) AS Total_Transactions,

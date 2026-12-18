@@ -1,0 +1,7 @@
+"Customer_ID","Customer_Name","Total_Transactions","Suspicious_Count","Avg_Risk_Score","Total_Amount_Moved","Recommended_Action"
+"C007","Tunde Adeleke",50,25,0.23,444610.31,"File SAR"
+"C008","Grace Mensah",46,24,0.21,680454.5,"File SAR"
+"C005","Emeka Nwosu",44,18,0.2,377970.01,"File SAR"
+"C001","Adewale Okafor",50,16,0.16,337661.32,"File SAR"
+"C003","Mohammed Al-Rashid",54,21,0.16,439353.96,"File SAR"
+"C004","Chidinma Obi",41,19,0.16,553858.43,"File SAR"

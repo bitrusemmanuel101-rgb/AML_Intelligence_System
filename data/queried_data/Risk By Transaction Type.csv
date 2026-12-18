@@ -1,0 +1,5 @@
+"Transaction_Type","Transaction_Count","Total_TPV","Suspicious_count","Average_Risk_Score"
+"Wire Transfer",226,3081383.67,149,0.25
+"Cash Deposit",97,858882.17,34,0.1
+"Mobile Money",82,299970.71,10,0.09
+"POS Transfer",95,374941.7,9,0.07

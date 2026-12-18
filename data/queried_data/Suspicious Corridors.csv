@@ -1,0 +1,11 @@
+"Sender_Country","Receiver_Country","Suspicious_Transaction","Suspicious_Count","Average_Risk_Score"
+"Nigeria","North Korea",324565.44,21,0.57
+"Nigeria","Myanmar",393359.02,23,0.54
+"Nigeria","Russia",474493.87,23,0.48
+"Nigeria","Iran",261066.76,14,0.45
+"UK","USA",100000,1,0.25
+"South Africa","South Africa",40000,2,0.23
+"UK","UK",115000,2,0.22
+"UAE","South Africa",15000,1,0.2
+"UAE","USA",5000,1,0.2
+"USA","South Africa",10000,1,0.2

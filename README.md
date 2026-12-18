@@ -129,7 +129,7 @@ An executive-facing dashboard was built directly on the featured dataset (not on
 
 A supervised classification model was trained to predict `AML_Label` from the engineered features, moving the system from purely rules-based detection to a model that can learn patterns not captured by manually written thresholds.
 
-**Feature selection:** `AML_Risk_Score`, `Regulatory_Structuring_Flag`, and `Policy_Structuring_Flag` were deliberately excluded from the model's input features, since each was mathematically derived from other features already included. Including them would have caused data leakage, artificially inflating accuracy without the model learning anything genuinely new.
+**Feature selection:** `AML_Risk_Score`, `Regulatory_Structuring_Flag`, and `Policy_Structuring_Flag` were deliberately excluded from the model's input features, since each was mathematically derived from other features already included, and would cause multicollinearity. Also Including them would have caused data leakage, artificially inflating accuracy without the model learning anything genuinely new.
 
 **Models trained and compared:**
 

@@ -1,0 +1,502 @@
+Transaction_ID,Customer_ID,Customer_Name,Account_Type,Transaction_Amount,Transaction_Date,Transaction_Time,Sender_Country,Receiver_Country,Transaction_Type,Frequency_7days,Previous_SAR_Flag,AML_Label
+TXN1079,C005,Emeka Nwosu,Personal,1366.63,2026-03-20,08:14,Nigeria,Nigeria,Cash Deposit,23,1,1
+TXN1316,C001,Adewale Okafor,Personal,787.17,2026-04-26,08:22,Nigeria,Ghana,Mobile Money,2,0,0
+TXN1485,C003,Mohammed Al-Rashid,Personal,6380.64,2026-03-18,21:56,Kenya,Nigeria,Cash Deposit,5,0,0
+TXN1396,C003,Mohammed Al-Rashid,Personal,7321.97,2026-06-02,08:20,Nigeria,Nigeria,POS Transfer,4,0,0
+TXN1167,C001,Adewale Okafor,Personal,2799.69,2026-04-03,09:11,South Africa,Ghana,Cash Deposit,2,0,0
+TXN1493,C003,Mohammed Al-Rashid,Personal,6220.66,2026-03-26,15:29,South Africa,Usa,Cash Deposit,1,0,0
+TXN1063,C007,Tunde Adeleke,Personal,3300.16,2026-02-12,14:58,Nigeria,Nigeria,Wire Transfer,18,1,1
+TXN1185,C003,Mohammed Al-Rashid,Personal,6510.83,2026-04-29,22:30,Nigeria,Uk,Mobile Money,1,0,0
+TXN1084,C002,Ngozi Eze,Business,9623.15,2026-01-17,12:31,Nigeria,Ghana,Wire Transfer,10,0,1
+TXN1124,C010,Sandra Uchenna,Business,3767.71,2026-02-26,20:04,Kenya,Uk,Cash Deposit,1,0,0
+TXN1073,C010,Sandra Uchenna,Business,5875.11,2026-05-18,15:29,Kenya,Kenya,Cash Deposit,7,0,0
+TXN1284,C003,Mohammed Al-Rashid,Personal,3323.55,2026-04-21,14:35,Nigeria,Nigeria,Wire Transfer,3,0,0
+TXN1131,C006,Fatima Bello,Business,10000.0,2026-02-07,19:00,Ghana,Uae,Wire Transfer,9,0,1
+TXN1068,C010,Sandra Uchenna,Business,15000.0,2026-02-25,14:44,Ghana,Uae,Wire Transfer,6,0,1
+TXN1070,C002,Ngozi Eze,Business,905.02,2026-06-01,22:53,Kenya,Usa,Wire Transfer,7,0,0
+TXN1472,C003,Mohammed Al-Rashid,Personal,5040.4,2026-03-24,19:03,Kenya,Uk,Mobile Money,7,0,0
+TXN1247,C005,Emeka Nwosu,Personal,3386.86,2026-04-15,05:49,Nigeria,Usa,POS Transfer,22,1,1
+TXN1030,C004,Chidinma Obi,Business,4673.46,2026-04-14,03:56,Nigeria,Usa,POS Transfer,1,0,0
+TXN1009,C010,Sandra Uchenna,Business,7089.0,2026-03-22,06:41,South Africa,Ghana,Cash Deposit,3,0,0
+TXN1055,C003,Mohammed Al-Rashid,Personal,7348.01,2026-05-13,14:03,Nigeria,Uk,POS Transfer,2,0,0
+TXN1321,C007,Tunde Adeleke,Personal,7052.99,2026-04-07,14:04,Nigeria,Uk,Mobile Money,5,0,0
+TXN1406,C001,Adewale Okafor,Personal,9198.91,2026-04-27,01:58,Nigeria,Myanmar,Wire Transfer,17,1,1
+TXN1475,C010,Sandra Uchenna,Business,7850.95,2026-05-16,15:35,Nigeria,Nigeria,Mobile Money,6,0,0
+TXN1400,C001,Adewale Okafor,Personal,3238.95,2026-02-14,08:25,Nigeria,Usa,Wire Transfer,18,1,1
+TXN1172,C008,Grace Mensah,Business,7733.52,2026-03-14,12:32,Ghana,Usa,Mobile Money,2,0,0
+TXN1376,C002,Ngozi Eze,Business,9100.93,2026-04-06,22:42,Nigeria,Myanmar,Wire Transfer,15,1,1
+TXN1482,C007,Tunde Adeleke,Personal,4325.19,2026-03-22,00:24,Nigeria,Usa,Wire Transfer,1,0,0
+TXN1268,C003,Mohammed Al-Rashid,Personal,6728.64,2026-05-19,20:03,Nigeria,Nigeria,Wire Transfer,7,0,0
+TXN1140,C002,Ngozi Eze,Business,3043.91,2026-01-24,13:06,Ghana,Unknown,Mobile Money,1,0,0
+TXN1229,C005,Emeka Nwosu,Personal,2241.95,2026-05-03,06:12,Kenya,Ghana,Cash Deposit,1,0,0
+TXN1449,C004,Chidinma Obi,Business,3639.98,2026-01-21,14:28,South Africa,Uk,Wire Transfer,3,0,0
+TXN1180,C008,Grace Mensah,Business,5722.905000000001,2026-06-02,17:01,Ghana,Kenya,Wire Transfer,4,0,0
+TXN1072,C008,Grace Mensah,Business,6646.79,2026-01-28,13:23,Ghana,Uk,Mobile Money,2,0,0
+TXN1275,C002,Ngozi Eze,Business,4570.27,2026-05-08,13:41,Nigeria,Usa,Cash Deposit,1,0,0
+TXN1231,C008,Grace Mensah,Business,4840.33,2026-01-26,21:49,Nigeria,Ghana,POS Transfer,18,1,1
+TXN1208,C002,Ngozi Eze,Business,3769.09,2026-01-16,05:28,Kenya,Usa,Mobile Money,2,0,0
+TXN1320,C004,Chidinma Obi,Business,6115.64,2026-02-07,22:20,South Africa,Uk,Mobile Money,2,0,0
+TXN1039,C006,Fatima Bello,Business,430.45,2026-05-30,17:09,Kenya,Nigeria,Cash Deposit,3,0,0
+TXN1153,C005,Emeka Nwosu,Personal,1457.8,2026-01-30,12:01,South Africa,Kenya,POS Transfer,1,0,0
+TXN1450,C008,Grace Mensah,Business,4501.33,2026-01-05,03:25,Nigeria,Nigeria,Mobile Money,7,0,0
+TXN1234,C001,Adewale Okafor,Personal,7434.79,2026-01-03,09:36,Kenya,Kenya,POS Transfer,4,0,0
+TXN1423,C006,Fatima Bello,Business,137.24,2026-06-11,05:20,Kenya,Ghana,Cash Deposit,7,0,0
+TXN1002,C008,Grace Mensah,Business,6094.58,2026-05-31,08:51,Ghana,Uk,Mobile Money,3,0,0
+TXN1403,C008,Grace Mensah,Business,5199.88,2026-03-24,08:46,Ghana,Uk,POS Transfer,2,0,0
+TXN1301,C009,Ibrahim Musa,Personal,3748.97,2026-05-04,11:30,Nigeria,Uk,Wire Transfer,17,1,1
+TXN1415,C009,Ibrahim Musa,Personal,6499.23,2026-03-03,01:51,South Africa,Kenya,Cash Deposit,6,0,0
+TXN1324,C006,Fatima Bello,Business,5722.905000000001,2026-05-21,18:08,Kenya,Nigeria,Wire Transfer,1,0,0
+TXN1367,C009,Ibrahim Musa,Personal,10000.0,2026-05-03,01:05,Uk,Ghana,Wire Transfer,8,0,1
+TXN1250,C005,Emeka Nwosu,Personal,4302.28,2026-04-29,21:46,Ghana,Ghana,Mobile Money,4,0,0
+TXN1117,C005,Emeka Nwosu,Personal,9635.98,2026-02-28,19:51,Nigeria,Myanmar,Wire Transfer,20,1,1
+TXN1076,C005,Emeka Nwosu,Personal,776.34,2026-05-23,00:33,South Africa,Uk,Cash Deposit,5,0,0
+TXN1491,C010,Sandra Uchenna,Business,9316.02,2026-02-09,18:36,Nigeria,Russia,Wire Transfer,12,1,1
+TXN1211,C004,Chidinma Obi,Business,2570.45,2026-02-10,10:59,Ghana,Uk,POS Transfer,5,0,0
+TXN1104,C008,Grace Mensah,Business,22233.69,2026-03-24,06:44,Nigeria,Russia,Wire Transfer,3,1,1
+TXN1033,C002,Ngozi Eze,Business,15000.0,2026-05-18,06:32,Nigeria,Ghana,Cash Deposit,10,0,1
+TXN1078,C005,Emeka Nwosu,Personal,2815.68,2026-05-29,11:30,Kenya,Kenya,POS Transfer,6,0,0
+TXN1082,C001,Adewale Okafor,Personal,5139.17,2026-05-22,09:44,South Africa,Nigeria,Wire Transfer,7,0,0
+TXN1469,C010,Sandra Uchenna,Business,5722.905000000001,2026-05-20,23:38,Nigeria,North Korea,Wire Transfer,7,1,1
+TXN1291,C006,Fatima Bello,Business,7745.33,2026-03-16,23:44,Ghana,Unknown,Mobile Money,4,0,0
+TXN1000,C002,Ngozi Eze,Business,10000.0,2026-01-07,23:17,Usa,Nigeria,Cash Deposit,6,0,1
+TXN1209,C006,Fatima Bello,Business,4168.34,2026-03-30,12:08,Nigeria,Kenya,POS Transfer,2,0,0
+TXN1011,C009,Ibrahim Musa,Personal,9108.55,2026-05-07,02:48,Nigeria,Uk,Wire Transfer,10,1,1
+TXN1228,C007,Tunde Adeleke,Personal,9945.76,2026-03-30,04:18,Nigeria,Ghana,Wire Transfer,13,1,1
+TXN1447,C001,Adewale Okafor,Personal,6829.78,2026-06-14,05:32,Ghana,Nigeria,POS Transfer,7,0,0
+TXN1022,C007,Tunde Adeleke,Personal,2898.95,2026-02-18,03:06,South Africa,Uk,Wire Transfer,7,0,0
+TXN1492,C001,Adewale Okafor,Personal,38291.73,2026-03-22,07:50,Nigeria,Russia,Wire Transfer,7,1,1
+TXN1077,C008,Grace Mensah,Business,236.22,2026-06-15,22:31,Kenya,Ghana,Cash Deposit,4,0,0
+TXN1093,C010,Sandra Uchenna,Business,35343.43,2026-03-06,00:05,Nigeria,Iran,Wire Transfer,7,0,1
+TXN1300,C007,Tunde Adeleke,Personal,1219.23,2026-01-22,03:53,Kenya,Kenya,Cash Deposit,4,0,0
+TXN1334,C009,Ibrahim Musa,Personal,6253.86,2026-06-03,19:46,Nigeria,Unknown,Cash Deposit,2,0,0
+TXN1132,C002,Ngozi Eze,Business,9787.64,2026-01-07,04:00,Nigeria,Myanmar,Wire Transfer,10,1,1
+TXN1018,C009,Ibrahim Musa,Personal,6066.6,2026-06-05,13:13,Ghana,Kenya,Mobile Money,4,0,0
+TXN1338,C001,Adewale Okafor,Personal,5000.0,2026-05-31,02:00,Nigeria,South Africa,Cash Deposit,11,0,1
+TXN1154,C002,Ngozi Eze,Business,721.31,2026-03-04,13:37,Kenya,Kenya,Mobile Money,2,0,0
+TXN1410,C004,Chidinma Obi,Business,6930.58,2026-03-10,20:26,Nigeria,Uk,Cash Deposit,2,0,0
+TXN1090,C007,Tunde Adeleke,Personal,7276.45,2026-01-30,17:14,Ghana,Nigeria,Cash Deposit,1,0,0
+TXN1494,C010,Sandra Uchenna,Business,7141.25,2026-01-21,08:54,Ghana,Kenya,Wire Transfer,6,0,0
+TXN1046,C007,Tunde Adeleke,Personal,9576.01,2026-06-05,16:07,Nigeria,Myanmar,Wire Transfer,10,1,1
+TXN1394,C005,Emeka Nwosu,Personal,374.36,2026-01-21,12:57,Ghana,Nigeria,POS Transfer,7,0,0
+TXN1194,C008,Grace Mensah,Business,4633.98,2026-04-05,11:28,Kenya,Uk,Mobile Money,3,0,0
+TXN1356,C004,Chidinma Obi,Business,100000.0,2026-03-16,08:54,Uk,Usa,Cash Deposit,10,0,1
+TXN1278,C005,Emeka Nwosu,Personal,6810.6,2026-02-11,18:15,Kenya,Unknown,Cash Deposit,7,0,0
+TXN1280,C006,Fatima Bello,Business,3659.35,2026-01-08,20:17,Ghana,Kenya,POS Transfer,5,0,0
+TXN1181,C010,Sandra Uchenna,Business,5348.53,2026-04-01,07:36,Nigeria,Usa,Wire Transfer,3,0,0
+TXN1272,C002,Ngozi Eze,Business,25000.0,2026-01-25,16:09,Uae,Kenya,Cash Deposit,10,0,1
+TXN1439,C007,Tunde Adeleke,Personal,462.52,2026-01-30,03:54,Ghana,Ghana,Mobile Money,3,0,0
+TXN1176,C006,Fatima Bello,Business,6729.49,2026-02-27,00:20,Kenya,Ghana,Wire Transfer,2,0,0
+TXN1069,C005,Emeka Nwosu,Personal,4648.79,2026-01-28,18:01,South Africa,Uk,Cash Deposit,6,0,0
+TXN1457,C008,Grace Mensah,Business,9925.96,2026-01-02,16:47,Nigeria,Uk,Wire Transfer,15,0,1
+TXN1297,C003,Mohammed Al-Rashid,Personal,5195.75,2026-06-15,19:02,South Africa,Kenya,POS Transfer,7,0,0
+TXN1416,C001,Adewale Okafor,Personal,3296.33,2026-05-08,09:16,Nigeria,Usa,Cash Deposit,6,0,0
+TXN1101,C007,Tunde Adeleke,Personal,1242.67,2026-05-04,15:15,Ghana,Usa,Cash Deposit,5,0,0
+TXN1487,C004,Chidinma Obi,Business,1371.54,2026-04-16,20:54,Ghana,Usa,Mobile Money,7,0,0
+TXN1204,C002,Ngozi Eze,Business,2268.16,2026-03-06,06:40,Kenya,Usa,Wire Transfer,5,0,0
+TXN1299,C007,Tunde Adeleke,Personal,1290.88,2026-04-29,21:37,Nigeria,Uk,Mobile Money,1,0,0
+TXN1325,C008,Grace Mensah,Business,3586.16,2026-01-05,03:59,Nigeria,Uk,Cash Deposit,2,0,0
+TXN1499,C004,Chidinma Obi,Business,10000.0,2026-05-05,07:04,Nigeria,Usa,Cash Deposit,8,0,1
+TXN1192,C001,Adewale Okafor,Personal,4153.38,2026-01-20,21:40,Ghana,Unknown,POS Transfer,2,0,0
+TXN1314,C009,Ibrahim Musa,Personal,3988.01,2026-05-11,03:36,Nigeria,South Africa,Wire Transfer,17,1,1
+TXN1182,C009,Ibrahim Musa,Personal,4477.8,2026-05-20,16:50,South Africa,Uk,POS Transfer,1,0,0
+TXN1397,C009,Ibrahim Musa,Personal,7000.38,2026-03-25,08:33,South Africa,Nigeria,Cash Deposit,4,0,0
+TXN1347,C004,Chidinma Obi,Business,9149.93,2026-01-12,15:23,Nigeria,Iran,Wire Transfer,18,1,1
+TXN1137,C007,Tunde Adeleke,Personal,4882.87,2026-06-02,16:18,Nigeria,Nigeria,Cash Deposit,7,0,0
+TXN1486,C002,Ngozi Eze,Business,4343.5,2026-01-11,00:36,Nigeria,Kenya,Mobile Money,2,0,0
+TXN1451,C009,Ibrahim Musa,Personal,5722.905000000001,2026-05-24,06:41,Kenya,Nigeria,Cash Deposit,7,0,0
+TXN1411,C010,Sandra Uchenna,Business,7549.74,2026-01-03,07:16,Kenya,Uk,Mobile Money,4,0,0
+TXN1438,C008,Grace Mensah,Business,6775.0,2026-01-13,03:52,Nigeria,Myanmar,Wire Transfer,8,1,1
+TXN1351,C005,Emeka Nwosu,Personal,3765.02,2026-05-25,09:47,South Africa,Ghana,Cash Deposit,6,0,0
+TXN1086,C009,Ibrahim Musa,Personal,6895.32,2026-04-08,14:58,South Africa,Kenya,Wire Transfer,5,0,0
+TXN1075,C006,Fatima Bello,Business,9258.09,2026-02-16,15:13,Nigeria,Myanmar,Wire Transfer,19,1,1
+TXN1461,C009,Ibrahim Musa,Personal,37147.3,2026-06-11,06:12,Nigeria,Myanmar,Wire Transfer,5,0,1
+TXN1015,C003,Mohammed Al-Rashid,Personal,7387.23,2026-04-06,05:34,Nigeria,Usa,POS Transfer,3,0,0
+TXN1274,C001,Adewale Okafor,Personal,9475.53,2026-01-24,12:24,Nigeria,Iran,Wire Transfer,12,1,1
+TXN1462,C009,Ibrahim Musa,Personal,9115.29,2026-05-19,22:40,Nigeria,Myanmar,Wire Transfer,18,1,1
+TXN1391,C006,Fatima Bello,Business,20000.0,2026-02-17,14:02,Kenya,Ghana,Wire Transfer,9,0,1
+TXN1019,C008,Grace Mensah,Business,5000.0,2026-05-13,14:07,Kenya,Nigeria,Wire Transfer,8,0,1
+TXN1333,C010,Sandra Uchenna,Business,10000.0,2026-04-09,11:27,Ghana,Kenya,Wire Transfer,6,0,1
+TXN1336,C004,Chidinma Obi,Business,9879.84,2026-05-08,20:38,Nigeria,Ghana,Wire Transfer,13,1,1
+TXN1056,C009,Ibrahim Musa,Personal,7142.26,2026-05-24,19:20,South Africa,Usa,Cash Deposit,4,0,0
+TXN1444,C003,Mohammed Al-Rashid,Personal,5722.905000000001,2026-05-04,15:07,Nigeria,Kenya,Mobile Money,6,0,0
+TXN1498,C010,Sandra Uchenna,Business,1515.25,2026-02-12,16:08,Ghana,Uk,Wire Transfer,3,0,0
+TXN1237,C007,Tunde Adeleke,Personal,853.54,2026-05-12,10:05,Ghana,Uk,Cash Deposit,3,0,0
+TXN1335,C007,Tunde Adeleke,Personal,6370.85,2026-03-17,20:03,Ghana,Uk,Wire Transfer,4,0,0
+TXN1383,C009,Ibrahim Musa,Personal,6926.0,2026-04-07,03:53,Ghana,Ghana,Wire Transfer,4,0,0
+TXN1483,C006,Fatima Bello,Business,2480.67,2026-05-09,03:18,Nigeria,Kenya,POS Transfer,7,0,0
+TXN1429,C004,Chidinma Obi,Business,37722.6,2026-02-12,12:01,Nigeria,North Korea,Wire Transfer,6,0,1
+TXN1148,C007,Tunde Adeleke,Personal,2826.87,2026-03-11,06:48,Nigeria,Kenya,POS Transfer,6,0,0
+TXN1025,C001,Adewale Okafor,Personal,6804.7,2026-05-19,00:05,Ghana,Uk,POS Transfer,4,0,0
+TXN1255,C009,Ibrahim Musa,Personal,25000.0,2026-02-26,13:19,Uae,Usa,Cash Deposit,7,0,1
+TXN1042,C002,Ngozi Eze,Business,1676.63,2026-04-08,01:54,South Africa,Kenya,Cash Deposit,3,0,0
+TXN1392,C003,Mohammed Al-Rashid,Personal,9540.91,2026-01-25,02:42,Nigeria,North Korea,Wire Transfer,18,1,1
+TXN1195,C004,Chidinma Obi,Business,28298.54,2026-01-30,00:47,Nigeria,Iran,Wire Transfer,7,1,1
+TXN1281,C007,Tunde Adeleke,Personal,776.98,2026-02-17,21:37,Kenya,Ghana,Wire Transfer,6,0,0
+TXN1126,C008,Grace Mensah,Business,4367.52,2026-04-05,21:47,Ghana,Uk,Wire Transfer,6,0,0
+TXN1495,C002,Ngozi Eze,Business,5722.905000000001,2026-01-05,16:40,Nigeria,Uae,Wire Transfer,11,0,1
+TXN1031,C010,Sandra Uchenna,Business,1713.65,2026-05-25,16:20,Kenya,Ghana,POS Transfer,3,0,0
+TXN1113,C003,Mohammed Al-Rashid,Personal,15000.0,2026-03-01,14:40,Usa,Nigeria,Cash Deposit,12,0,1
+TXN1352,C003,Mohammed Al-Rashid,Personal,20589.07,2026-01-02,13:01,Nigeria,Iran,Wire Transfer,8,0,1
+TXN1210,C002,Ngozi Eze,Business,727.72,2026-03-10,14:15,Nigeria,Uk,POS Transfer,25,1,1
+TXN1307,C010,Sandra Uchenna,Business,2848.6,2026-04-10,19:25,South Africa,Usa,Mobile Money,2,0,0
+TXN1057,C008,Grace Mensah,Business,50000.0,2026-04-26,08:48,Kenya,South Africa,Wire Transfer,12,0,1
+TXN1362,C003,Mohammed Al-Rashid,Personal,7862.28,2026-02-01,00:03,Ghana,Ghana,POS Transfer,7,0,0
+TXN1024,C004,Chidinma Obi,Business,2300.51,2026-05-18,14:08,Ghana,Nigeria,Wire Transfer,4,0,0
+TXN1017,C002,Ngozi Eze,Business,1093.51,2026-05-05,02:48,South Africa,Usa,Mobile Money,2,0,0
+TXN1249,C002,Ngozi Eze,Business,5850.08,2026-02-15,17:25,Ghana,Nigeria,Wire Transfer,7,0,0
+TXN1066,C008,Grace Mensah,Business,9942.4,2026-01-05,23:34,Nigeria,Ghana,Wire Transfer,9,0,1
+TXN1248,C006,Fatima Bello,Business,3082.22,2026-04-08,14:55,Nigeria,Usa,Mobile Money,2,0,0
+TXN1155,C003,Mohammed Al-Rashid,Personal,2794.78,2026-01-20,16:40,Nigeria,South Africa,Mobile Money,17,1,1
+TXN1094,C003,Mohammed Al-Rashid,Personal,2297.44,2026-05-01,16:41,South Africa,Uk,POS Transfer,1,0,0
+TXN1245,C008,Grace Mensah,Business,6474.63,2026-05-25,01:35,Nigeria,Uk,Wire Transfer,3,0,0
+TXN1432,C007,Tunde Adeleke,Personal,3847.73,2026-04-24,12:07,Ghana,Ghana,Wire Transfer,6,0,0
+TXN1023,C002,Ngozi Eze,Business,5722.905000000001,2026-01-16,12:46,Nigeria,North Korea,Wire Transfer,13,1,1
+TXN1317,C010,Sandra Uchenna,Business,6300.31,2026-06-11,13:10,Ghana,Nigeria,Mobile Money,5,0,0
+TXN1479,C002,Ngozi Eze,Business,6933.11,2026-02-23,21:40,South Africa,Nigeria,POS Transfer,2,0,0
+TXN1323,C002,Ngozi Eze,Business,6616.3,2026-05-17,12:13,South Africa,Kenya,Mobile Money,3,0,0
+TXN1005,C010,Sandra Uchenna,Business,9225.62,2026-02-19,22:04,Nigeria,Uae,Wire Transfer,9,0,1
+TXN1116,C005,Emeka Nwosu,Personal,25000.0,2026-01-06,21:25,South Africa,Usa,Cash Deposit,5,0,1
+TXN1045,C003,Mohammed Al-Rashid,Personal,2455.54,2026-05-29,08:02,Nigeria,Usa,Mobile Money,24,1,1
+TXN1427,C007,Tunde Adeleke,Personal,42072.97,2026-05-09,18:19,Nigeria,Unknown,Wire Transfer,7,1,1
+TXN1016,C001,Adewale Okafor,Personal,6473.52,2026-01-29,11:56,Ghana,Nigeria,Wire Transfer,2,0,0
+TXN1470,C003,Mohammed Al-Rashid,Personal,1042.9,2026-01-20,05:11,Nigeria,Uk,Mobile Money,3,0,0
+TXN1361,C005,Emeka Nwosu,Personal,4492.03,2026-02-14,00:25,Ghana,Nigeria,Wire Transfer,4,0,0
+TXN1003,C003,Mohammed Al-Rashid,Personal,935.22,2026-02-25,10:06,Nigeria,South Africa,Mobile Money,17,1,1
+TXN1360,C004,Chidinma Obi,Business,5722.905000000001,2026-03-25,04:05,South Africa,Usa,Mobile Money,1,0,0
+TXN1420,C008,Grace Mensah,Business,4710.24,2026-01-31,15:03,Nigeria,Uk,Wire Transfer,2,0,0
+TXN1060,C009,Ibrahim Musa,Personal,23906.46,2026-04-30,13:03,Nigeria,Iran,Wire Transfer,9,1,1
+TXN1110,C002,Ngozi Eze,Business,5000.0,2026-04-24,05:44,Nigeria,Kenya,Cash Deposit,5,0,1
+TXN1322,C006,Fatima Bello,Business,6964.37,2026-04-27,15:20,Nigeria,Uk,Mobile Money,6,0,0
+TXN1266,C004,Chidinma Obi,Business,5722.905000000001,2026-04-08,18:53,Usa,Usa,Cash Deposit,10,0,1
+TXN1029,C009,Ibrahim Musa,Personal,732.88,2026-05-16,05:03,Ghana,Nigeria,Wire Transfer,5,0,0
+TXN1480,C002,Ngozi Eze,Business,399.3,2026-02-09,00:29,Nigeria,Nigeria,Mobile Money,2,0,0
+TXN1173,C001,Adewale Okafor,Personal,9933.36,2026-06-14,15:55,Nigeria,Iran,Wire Transfer,14,1,1
+TXN1026,C004,Chidinma Obi,Business,9984.32,2026-04-13,01:10,Nigeria,Myanmar,Wire Transfer,17,1,1
+TXN1007,C002,Ngozi Eze,Business,2034.01,2026-06-05,20:10,South Africa,Uk,Cash Deposit,3,0,0
+TXN1460,C008,Grace Mensah,Business,7102.85,2026-02-04,04:26,Kenya,Usa,Mobile Money,7,0,0
+TXN1108,C002,Ngozi Eze,Business,7637.7,2026-03-26,21:54,South Africa,Usa,Wire Transfer,1,0,0
+TXN1037,C005,Emeka Nwosu,Personal,5133.2,2026-01-12,00:21,Kenya,Ghana,POS Transfer,6,0,0
+TXN1157,C008,Grace Mensah,Business,5480.95,2026-04-29,18:48,Kenya,Kenya,POS Transfer,2,0,0
+TXN1474,C002,Ngozi Eze,Business,19934.76,2026-03-31,07:56,Nigeria,Myanmar,Wire Transfer,7,0,1
+TXN1118,C003,Mohammed Al-Rashid,Personal,411.44,2026-06-10,03:57,South Africa,Nigeria,Mobile Money,5,0,0
+TXN1114,C009,Ibrahim Musa,Personal,7902.45,2026-02-10,02:28,Kenya,Uk,Mobile Money,6,0,0
+TXN1175,C006,Fatima Bello,Business,9373.59,2026-01-07,13:03,Nigeria,Russia,Wire Transfer,11,1,1
+TXN1265,C001,Adewale Okafor,Personal,5788.09,2026-03-08,17:59,Kenya,Ghana,Mobile Money,2,0,0
+TXN1414,C008,Grace Mensah,Business,6905.78,2026-01-17,10:17,Kenya,Kenya,Cash Deposit,2,0,0
+TXN1144,C001,Adewale Okafor,Personal,7380.15,2026-02-16,08:44,Kenya,Nigeria,Cash Deposit,2,0,0
+TXN1374,C009,Ibrahim Musa,Personal,1691.57,2026-05-03,00:21,Ghana,Kenya,Cash Deposit,6,0,0
+TXN1440,C008,Grace Mensah,Business,3043.72,2026-06-09,08:56,Kenya,Ghana,POS Transfer,1,0,0
+TXN1203,C009,Ibrahim Musa,Personal,47063.2,2026-02-09,09:10,Nigeria,North Korea,Wire Transfer,8,1,1
+TXN1222,C003,Mohammed Al-Rashid,Personal,6745.22,2026-05-15,20:46,Ghana,Ghana,Wire Transfer,1,0,0
+TXN1225,C003,Mohammed Al-Rashid,Personal,5439.36,2026-04-28,17:21,Kenya,Usa,Cash Deposit,4,0,0
+TXN1452,C008,Grace Mensah,Business,3837.76,2026-03-26,17:49,Kenya,Uk,Wire Transfer,1,0,0
+TXN1141,C002,Ngozi Eze,Business,6027.25,2026-04-16,11:55,Nigeria,Kenya,Mobile Money,5,0,0
+TXN1370,C009,Ibrahim Musa,Personal,891.06,2026-04-02,18:14,Ghana,Kenya,Wire Transfer,5,0,0
+TXN1067,C001,Adewale Okafor,Personal,9150.86,2026-03-05,06:53,Nigeria,Ghana,Wire Transfer,15,0,1
+TXN1218,C006,Fatima Bello,Business,4519.09,2026-05-02,16:29,Nigeria,Ghana,Mobile Money,17,1,1
+TXN1168,C003,Mohammed Al-Rashid,Personal,4110.75,2026-01-20,09:54,Nigeria,Kenya,Cash Deposit,7,0,0
+TXN1187,C005,Emeka Nwosu,Personal,100000.0,2026-01-10,20:12,South Africa,Nigeria,Cash Deposit,10,0,1
+TXN1381,C008,Grace Mensah,Business,5000.0,2026-01-03,08:13,Kenya,Kenya,Wire Transfer,6,0,1
+TXN1220,C001,Adewale Okafor,Personal,2374.43,2026-04-05,10:43,Nigeria,Kenya,Wire Transfer,24,1,1
+TXN1193,C001,Adewale Okafor,Personal,2993.99,2026-02-02,02:15,South Africa,Usa,Cash Deposit,1,0,0
+TXN1271,C001,Adewale Okafor,Personal,15000.0,2026-01-05,16:46,Nigeria,Uae,Wire Transfer,11,0,1
+TXN1109,C004,Chidinma Obi,Business,10000.0,2026-06-11,21:58,Usa,Nigeria,Wire Transfer,11,0,1
+TXN1357,C008,Grace Mensah,Business,1175.28,2026-03-11,07:04,Nigeria,Ghana,Cash Deposit,1,0,0
+TXN1145,C010,Sandra Uchenna,Business,7777.3,2026-04-13,02:09,Nigeria,Usa,POS Transfer,2,0,0
+TXN1092,C007,Tunde Adeleke,Personal,735.49,2026-03-11,16:34,Nigeria,Uk,Mobile Money,6,0,0
+TXN1152,C007,Tunde Adeleke,Personal,9309.93,2026-01-05,14:58,Nigeria,Uae,Wire Transfer,14,1,1
+TXN1227,C008,Grace Mensah,Business,7482.43,2026-03-23,15:22,Kenya,Kenya,POS Transfer,1,0,0
+TXN1238,C001,Adewale Okafor,Personal,2209.26,2026-03-08,12:15,Kenya,Kenya,Wire Transfer,5,0,0
+TXN1083,C010,Sandra Uchenna,Business,1556.47,2026-03-14,15:30,Nigeria,Kenya,POS Transfer,7,0,0
+TXN1253,C007,Tunde Adeleke,Personal,43867.86,2026-04-23,07:34,Nigeria,Iran,Wire Transfer,5,1,1
+TXN1165,C002,Ngozi Eze,Business,5722.905000000001,2026-05-30,21:09,South Africa,Ghana,Wire Transfer,5,0,0
+TXN1163,C006,Fatima Bello,Business,5463.29,2026-03-14,12:26,Nigeria,Kenya,Mobile Money,1,0,0
+TXN1199,C009,Ibrahim Musa,Personal,1970.22,2026-02-27,03:12,South Africa,Nigeria,Mobile Money,3,0,0
+TXN1340,C002,Ngozi Eze,Business,1970.38,2026-05-11,06:51,Nigeria,Uae,Wire Transfer,22,1,1
+TXN1074,C002,Ngozi Eze,Business,4601.81,2026-03-13,14:15,South Africa,Kenya,POS Transfer,1,0,0
+TXN1312,C007,Tunde Adeleke,Personal,3960.73,2026-05-06,13:45,Nigeria,Usa,Cash Deposit,1,0,0
+TXN1244,C010,Sandra Uchenna,Business,6488.67,2026-05-06,02:57,South Africa,Ghana,POS Transfer,5,0,0
+TXN1477,C007,Tunde Adeleke,Personal,25000.0,2026-03-07,17:46,South Africa,South Africa,Cash Deposit,10,0,1
+TXN1119,C003,Mohammed Al-Rashid,Personal,1487.56,2026-01-24,09:20,Ghana,Usa,Mobile Money,3,0,0
+TXN1456,C006,Fatima Bello,Business,6715.98,2026-01-28,13:02,Nigeria,Uk,Cash Deposit,4,0,0
+TXN1412,C008,Grace Mensah,Business,25000.0,2026-03-06,06:29,South Africa,Uae,Wire Transfer,11,0,1
+TXN1262,C004,Chidinma Obi,Business,9239.09,2026-06-04,22:13,Nigeria,Myanmar,Wire Transfer,14,1,1
+TXN1358,C008,Grace Mensah,Business,2112.29,2026-04-30,10:26,Nigeria,South Africa,POS Transfer,15,1,1
+TXN1405,C003,Mohammed Al-Rashid,Personal,44383.13,2026-05-15,18:01,Nigeria,North Korea,Wire Transfer,3,0,1
+TXN1305,C010,Sandra Uchenna,Business,1725.7,2026-04-20,12:00,Nigeria,Usa,Cash Deposit,1,0,0
+TXN1422,C007,Tunde Adeleke,Personal,50000.0,2026-05-26,14:09,Ghana,South Africa,Cash Deposit,6,0,1
+TXN1331,C003,Mohammed Al-Rashid,Personal,9643.52,2026-01-18,16:36,Nigeria,Uae,Wire Transfer,13,0,1
+TXN1388,C006,Fatima Bello,Business,50000.0,2026-01-01,13:05,Usa,Uae,Wire Transfer,12,0,1
+TXN1277,C006,Fatima Bello,Business,4193.11,2026-01-05,06:37,Nigeria,South Africa,Wire Transfer,18,1,1
+TXN1036,C006,Fatima Bello,Business,4092.73,2026-02-22,21:40,Kenya,Nigeria,POS Transfer,1,0,0
+TXN1196,C008,Grace Mensah,Business,7989.17,2026-02-24,19:18,Ghana,Nigeria,Wire Transfer,2,0,0
+TXN1139,C006,Fatima Bello,Business,10000.0,2026-04-20,10:42,Usa,Uk,Wire Transfer,6,0,1
+TXN1369,C001,Adewale Okafor,Personal,9802.58,2026-03-23,19:14,Nigeria,Uae,Wire Transfer,8,1,1
+TXN1473,C002,Ngozi Eze,Business,4212.79,2026-03-23,16:14,Ghana,Uk,POS Transfer,5,0,0
+TXN1380,C003,Mohammed Al-Rashid,Personal,49207.08,2026-03-26,23:04,Nigeria,North Korea,Wire Transfer,4,1,1
+TXN1289,C005,Emeka Nwosu,Personal,3101.13,2026-01-02,12:21,Kenya,Uk,POS Transfer,3,0,0
+TXN1059,C003,Mohammed Al-Rashid,Personal,1462.79,2026-03-01,12:44,Nigeria,Uk,Mobile Money,18,1,1
+TXN1111,C006,Fatima Bello,Business,20000.0,2026-04-06,13:09,Uae,Usa,Wire Transfer,7,0,1
+TXN1089,C005,Emeka Nwosu,Personal,5530.34,2026-03-14,22:55,Kenya,Unknown,Cash Deposit,6,0,0
+TXN1296,C009,Ibrahim Musa,Personal,3960.29,2026-06-02,20:58,Nigeria,Unknown,Mobile Money,22,1,1
+TXN1006,C002,Ngozi Eze,Business,2982.17,2026-04-08,08:29,Kenya,Kenya,Mobile Money,2,0,0
+TXN1365,C003,Mohammed Al-Rashid,Personal,4019.4,2026-05-27,13:52,South Africa,Uk,Mobile Money,2,0,0
+TXN1349,C002,Ngozi Eze,Business,9220.95,2026-05-09,21:57,Nigeria,Uk,Wire Transfer,8,1,1
+TXN1342,C010,Sandra Uchenna,Business,5298.61,2026-06-05,01:19,Ghana,Nigeria,Cash Deposit,1,0,0
+TXN1158,C002,Ngozi Eze,Business,15000.0,2026-05-01,14:40,Uae,Nigeria,Wire Transfer,10,0,1
+TXN1150,C005,Emeka Nwosu,Personal,15000.0,2026-02-24,04:48,Nigeria,Nigeria,Cash Deposit,12,0,1
+TXN1177,C005,Emeka Nwosu,Personal,3674.91,2026-05-01,22:53,Nigeria,Uk,Wire Transfer,21,1,1
+TXN1399,C005,Emeka Nwosu,Personal,3126.04,2026-05-18,11:56,South Africa,Usa,POS Transfer,5,0,0
+TXN1184,C002,Ngozi Eze,Business,9044.29,2026-05-29,23:48,Nigeria,Myanmar,Wire Transfer,20,1,1
+TXN1286,C009,Ibrahim Musa,Personal,22132.94,2026-03-04,18:33,Nigeria,North Korea,Wire Transfer,7,1,1
+TXN1010,C004,Chidinma Obi,Business,3484.63,2026-05-24,17:16,South Africa,Kenya,Cash Deposit,2,0,0
+TXN1386,C010,Sandra Uchenna,Business,1424.98,2026-04-22,05:03,Nigeria,Ghana,Mobile Money,18,1,1
+TXN1103,C010,Sandra Uchenna,Business,3627.72,2026-05-29,21:31,South Africa,Kenya,POS Transfer,3,0,0
+TXN1081,C004,Chidinma Obi,Business,5636.68,2026-03-17,07:23,Nigeria,North Korea,Wire Transfer,7,0,1
+TXN1038,C009,Ibrahim Musa,Personal,4752.73,2026-04-20,17:00,Nigeria,Usa,Wire Transfer,14,1,1
+TXN1318,C009,Ibrahim Musa,Personal,49055.01,2026-03-13,19:34,Nigeria,Myanmar,Wire Transfer,7,1,1
+TXN1198,C009,Ibrahim Musa,Personal,5722.905000000001,2026-05-19,09:57,Usa,Usa,Cash Deposit,7,0,1
+TXN1261,C008,Grace Mensah,Business,221.14,2026-02-23,10:19,Ghana,Nigeria,POS Transfer,6,0,0
+TXN1146,C007,Tunde Adeleke,Personal,9720.87,2026-04-27,10:10,Nigeria,Iran,Wire Transfer,10,1,1
+TXN1398,C003,Mohammed Al-Rashid,Personal,7523.23,2026-05-26,18:37,Nigeria,Usa,Wire Transfer,7,0,0
+TXN1147,C003,Mohammed Al-Rashid,Personal,2249.61,2026-02-10,19:03,South Africa,Uk,POS Transfer,5,0,0
+TXN1310,C009,Ibrahim Musa,Personal,17997.56,2026-06-15,05:35,Nigeria,North Korea,Wire Transfer,8,1,1
+TXN1290,C010,Sandra Uchenna,Business,5592.81,2026-02-04,09:20,South Africa,Kenya,POS Transfer,2,0,0
+TXN1123,C010,Sandra Uchenna,Business,1552.2,2026-04-08,20:23,Nigeria,Nigeria,Mobile Money,21,1,1
+TXN1373,C009,Ibrahim Musa,Personal,9055.61,2026-03-21,05:31,Nigeria,Uk,Wire Transfer,11,0,1
+TXN1096,C005,Emeka Nwosu,Personal,2584.69,2026-04-13,17:02,Kenya,Nigeria,POS Transfer,7,0,0
+TXN1143,C009,Ibrahim Musa,Personal,10000.0,2026-04-05,03:48,South Africa,Uk,Cash Deposit,5,0,1
+TXN1239,C005,Emeka Nwosu,Personal,9117.04,2026-04-03,22:15,Nigeria,Uae,Wire Transfer,10,1,1
+TXN1478,C008,Grace Mensah,Business,2630.47,2026-01-12,09:57,Nigeria,Nigeria,Wire Transfer,2,0,0
+TXN1097,C009,Ibrahim Musa,Personal,3364.66,2026-01-01,21:55,Ghana,Usa,POS Transfer,3,0,0
+TXN1354,C002,Ngozi Eze,Business,3363.15,2026-01-12,07:57,Kenya,Uk,Wire Transfer,6,0,0
+TXN1122,C007,Tunde Adeleke,Personal,2158.64,2026-01-04,08:34,Nigeria,Usa,Mobile Money,22,1,1
+TXN1183,C006,Fatima Bello,Business,9067.49,2026-03-06,23:01,Nigeria,North Korea,Wire Transfer,20,1,1
+TXN1202,C003,Mohammed Al-Rashid,Personal,48481.91,2026-05-22,20:37,Nigeria,Russia,Wire Transfer,3,0,1
+TXN1246,C004,Chidinma Obi,Business,5633.04,2026-05-29,02:02,Nigeria,Nigeria,Wire Transfer,4,0,0
+TXN1421,C007,Tunde Adeleke,Personal,9845.7,2026-05-16,09:26,Nigeria,Ghana,Wire Transfer,11,1,1
+TXN1302,C005,Emeka Nwosu,Personal,9339.65,2026-01-12,22:07,Nigeria,Ghana,Wire Transfer,10,0,1
+TXN1355,C010,Sandra Uchenna,Business,3215.38,2026-01-25,16:08,Nigeria,Uk,Cash Deposit,6,0,0
+TXN1304,C007,Tunde Adeleke,Personal,3513.86,2026-06-11,05:11,Nigeria,Usa,POS Transfer,2,0,0
+TXN1434,C009,Ibrahim Musa,Personal,978.19,2026-06-08,03:18,Nigeria,Ghana,Cash Deposit,21,1,1
+TXN1287,C005,Emeka Nwosu,Personal,17418.28,2026-05-07,04:04,Nigeria,Myanmar,Wire Transfer,10,0,1
+TXN1125,C001,Adewale Okafor,Personal,1556.6,2026-01-10,09:31,Nigeria,Uae,POS Transfer,14,1,1
+TXN1454,C002,Ngozi Eze,Business,3725.85,2026-01-12,05:31,Nigeria,Usa,Wire Transfer,18,1,1
+TXN1223,C004,Chidinma Obi,Business,3362.38,2026-01-05,14:20,Ghana,Uk,POS Transfer,5,0,0
+TXN1424,C010,Sandra Uchenna,Business,5722.905000000001,2026-02-10,15:50,South Africa,Uk,POS Transfer,4,0,0
+TXN1219,C003,Mohammed Al-Rashid,Personal,4790.42,2026-04-11,19:47,South Africa,Usa,POS Transfer,3,0,0
+TXN1129,C004,Chidinma Obi,Business,5169.47,2026-02-01,14:05,Nigeria,Nigeria,Mobile Money,7,0,0
+TXN1426,C001,Adewale Okafor,Personal,50000.0,2026-01-02,20:46,Kenya,Kenya,Wire Transfer,7,0,1
+TXN1402,C006,Fatima Bello,Business,6880.05,2026-03-19,09:17,Nigeria,Ghana,Mobile Money,2,0,0
+TXN1332,C003,Mohammed Al-Rashid,Personal,5722.905000000001,2026-04-16,19:43,Nigeria,Ghana,Wire Transfer,7,0,0
+TXN1382,C001,Adewale Okafor,Personal,1414.07,2026-04-09,14:46,South Africa,Uk,Mobile Money,4,0,0
+TXN1407,C009,Ibrahim Musa,Personal,637.53,2026-04-12,20:59,Nigeria,Kenya,POS Transfer,19,1,1
+TXN1476,C008,Grace Mensah,Business,2026.23,2026-03-03,20:39,Nigeria,Kenya,Wire Transfer,4,0,0
+TXN1298,C002,Ngozi Eze,Business,38608.39,2026-01-03,03:16,Nigeria,North Korea,Wire Transfer,10,1,1
+TXN1294,C004,Chidinma Obi,Business,6333.71,2026-03-06,21:09,Nigeria,Uk,POS Transfer,5,0,0
+TXN1371,C004,Chidinma Obi,Business,7933.18,2026-05-28,12:22,Ghana,Ghana,Mobile Money,2,0,0
+TXN1390,C008,Grace Mensah,Business,2948.57,2026-05-06,21:16,Nigeria,Ghana,POS Transfer,17,1,1
+TXN1112,C003,Mohammed Al-Rashid,Personal,9682.45,2026-01-21,19:55,Nigeria,Russia,Wire Transfer,19,1,1
+TXN1179,C004,Chidinma Obi,Business,33752.83,2026-03-19,03:03,Nigeria,Russia,Wire Transfer,4,0,1
+TXN1311,C010,Sandra Uchenna,Business,1641.52,2026-01-14,11:00,South Africa,Usa,POS Transfer,5,0,0
+TXN1436,C008,Grace Mensah,Business,9088.11,2026-03-26,07:00,Nigeria,Ghana,Wire Transfer,15,0,1
+TXN1489,C002,Ngozi Eze,Business,3948.8,2026-03-06,03:12,Kenya,Kenya,Cash Deposit,2,0,0
+TXN1364,C008,Grace Mensah,Business,6490.21,2026-02-02,02:57,Nigeria,Nigeria,Wire Transfer,4,0,0
+TXN1233,C003,Mohammed Al-Rashid,Personal,7977.66,2026-04-17,05:59,South Africa,Uk,Mobile Money,2,0,0
+TXN1446,C007,Tunde Adeleke,Personal,5167.1,2026-03-05,15:22,Ghana,Usa,Wire Transfer,5,0,0
+TXN1164,C002,Ngozi Eze,Business,50000.0,2026-05-23,21:24,South Africa,Usa,Cash Deposit,7,0,1
+TXN1136,C006,Fatima Bello,Business,3309.43,2026-06-05,04:04,Nigeria,Uae,Mobile Money,20,1,1
+TXN1197,C008,Grace Mensah,Business,6503.05,2026-02-14,22:28,Kenya,Kenya,Wire Transfer,6,0,0
+TXN1258,C008,Grace Mensah,Business,4502.57,2026-01-15,17:26,Ghana,Uk,Mobile Money,2,0,0
+TXN1232,C008,Grace Mensah,Business,5722.905000000001,2026-02-21,09:20,South Africa,Nigeria,Wire Transfer,8,0,1
+TXN1115,C008,Grace Mensah,Business,942.56,2026-03-19,06:24,South Africa,Usa,Mobile Money,3,0,0
+TXN1120,C003,Mohammed Al-Rashid,Personal,100000.0,2026-03-07,15:51,Kenya,South Africa,Cash Deposit,6,0,1
+TXN1353,C007,Tunde Adeleke,Personal,1981.52,2026-03-20,03:13,South Africa,Nigeria,Mobile Money,2,0,0
+TXN1224,C001,Adewale Okafor,Personal,7985.17,2026-02-05,16:13,South Africa,Usa,Mobile Money,4,0,0
+TXN1408,C003,Mohammed Al-Rashid,Personal,9163.35,2026-05-02,18:35,Nigeria,Myanmar,Wire Transfer,11,1,1
+TXN1341,C005,Emeka Nwosu,Personal,16001.59,2026-04-22,23:54,Nigeria,Russia,Wire Transfer,4,1,1
+TXN1127,C008,Grace Mensah,Business,9366.82,2026-06-07,13:17,Nigeria,Uae,Wire Transfer,15,0,1
+TXN1285,C010,Sandra Uchenna,Business,9291.56,2026-06-03,10:55,Nigeria,Russia,Wire Transfer,11,1,1
+TXN1417,C006,Fatima Bello,Business,3858.31,2026-02-26,21:34,Kenya,Usa,Cash Deposit,3,0,0
+TXN1107,C001,Adewale Okafor,Personal,1319.45,2026-02-06,13:55,South Africa,Kenya,POS Transfer,3,0,0
+TXN1375,C006,Fatima Bello,Business,7346.07,2026-01-16,00:09,Nigeria,Usa,Mobile Money,7,0,0
+TXN1329,C003,Mohammed Al-Rashid,Personal,9730.03,2026-05-03,02:14,Nigeria,Iran,Wire Transfer,11,1,1
+TXN1133,C003,Mohammed Al-Rashid,Personal,4256.08,2026-03-09,01:08,Nigeria,Uk,Mobile Money,4,0,0
+TXN1368,C007,Tunde Adeleke,Personal,2817.87,2026-04-02,15:34,Kenya,Uk,Cash Deposit,3,0,0
+TXN1044,C006,Fatima Bello,Business,6764.92,2026-06-14,16:25,Kenya,Nigeria,Mobile Money,1,0,0
+TXN1468,C001,Adewale Okafor,Personal,6897.51,2026-03-06,06:39,South Africa,Ghana,Mobile Money,6,0,0
+TXN1065,C008,Grace Mensah,Business,2298.23,2026-03-25,10:48,South Africa,Kenya,Wire Transfer,7,0,0
+TXN1283,C002,Ngozi Eze,Business,9269.5,2026-01-02,09:28,Nigeria,North Korea,Wire Transfer,11,1,1
+TXN1085,C010,Sandra Uchenna,Business,3940.0,2026-03-19,02:15,Nigeria,Uae,Cash Deposit,21,1,1
+TXN1242,C004,Chidinma Obi,Business,5659.75,2026-06-02,02:33,Nigeria,Usa,Wire Transfer,1,0,0
+TXN1186,C004,Chidinma Obi,Business,9924.04,2026-01-12,06:56,Nigeria,Uk,Wire Transfer,14,1,1
+TXN1425,C008,Grace Mensah,Business,5872.21,2026-04-09,00:02,Nigeria,Kenya,Cash Deposit,7,0,0
+TXN1159,C005,Emeka Nwosu,Personal,9823.38,2026-04-29,14:02,Nigeria,Ghana,Wire Transfer,9,1,1
+TXN1012,C010,Sandra Uchenna,Business,3797.59,2026-01-17,12:24,Kenya,Usa,Wire Transfer,7,0,0
+TXN1035,C002,Ngozi Eze,Business,5965.09,2026-02-04,08:07,Ghana,Kenya,Cash Deposit,3,0,0
+TXN1028,C004,Chidinma Obi,Business,6009.01,2026-01-15,18:47,Nigeria,Nigeria,POS Transfer,5,0,0
+TXN1170,C007,Tunde Adeleke,Personal,24988.94,2026-04-04,21:46,Nigeria,Myanmar,Wire Transfer,10,0,1
+TXN1142,C006,Fatima Bello,Business,34553.13,2026-01-27,18:32,Nigeria,North Korea,Wire Transfer,4,1,1
+TXN1404,C008,Grace Mensah,Business,9783.58,2026-05-13,11:52,Nigeria,Ghana,Wire Transfer,12,1,1
+TXN1346,C005,Emeka Nwosu,Personal,1904.39,2026-01-27,18:43,Nigeria,Nigeria,Wire Transfer,7,0,0
+TXN1221,C010,Sandra Uchenna,Business,6231.68,2026-05-02,08:41,Ghana,Nigeria,POS Transfer,5,0,0
+TXN1095,C006,Fatima Bello,Business,6876.09,2026-04-15,10:20,Kenya,Uk,POS Transfer,6,0,0
+TXN1051,C008,Grace Mensah,Business,6370.51,2026-04-24,21:13,Ghana,Nigeria,Mobile Money,3,0,0
+TXN1240,C009,Ibrahim Musa,Personal,5722.905000000001,2026-03-21,22:07,Kenya,Usa,Cash Deposit,2,0,0
+TXN1377,C003,Mohammed Al-Rashid,Personal,7689.23,2026-02-10,23:27,Kenya,Ghana,Mobile Money,6,0,0
+TXN1384,C001,Adewale Okafor,Personal,5000.0,2026-03-17,00:20,Nigeria,Kenya,Cash Deposit,7,0,1
+TXN1178,C002,Ngozi Eze,Business,4435.55,2026-01-05,08:13,South Africa,Nigeria,Mobile Money,7,0,0
+TXN1041,C003,Mohammed Al-Rashid,Personal,2724.27,2026-04-16,00:11,South Africa,Ghana,Cash Deposit,3,0,0
+TXN1442,C003,Mohammed Al-Rashid,Personal,7854.4,2026-01-29,04:44,Ghana,Nigeria,POS Transfer,4,0,0
+TXN1393,C001,Adewale Okafor,Personal,5527.84,2026-04-10,16:26,South Africa,Usa,POS Transfer,2,0,0
+TXN1206,C002,Ngozi Eze,Business,5243.93,2026-01-12,20:49,South Africa,Usa,Wire Transfer,6,0,0
+TXN1282,C002,Ngozi Eze,Business,5107.82,2026-03-10,04:24,South Africa,Kenya,Wire Transfer,3,0,0
+TXN1254,C004,Chidinma Obi,Business,5413.0,2026-05-28,10:36,Kenya,Ghana,Cash Deposit,3,0,0
+TXN1418,C009,Ibrahim Musa,Personal,5722.905000000001,2026-02-16,09:06,Ghana,Kenya,Wire Transfer,6,0,0
+TXN1004,C001,Adewale Okafor,Personal,3090.42,2026-04-28,17:07,Kenya,Usa,Mobile Money,7,0,0
+TXN1256,C009,Ibrahim Musa,Personal,5403.61,2026-05-07,01:22,Kenya,Uk,Cash Deposit,4,0,0
+TXN1455,C005,Emeka Nwosu,Personal,4334.87,2026-06-06,06:12,Nigeria,Ghana,Cash Deposit,19,1,1
+TXN1100,C002,Ngozi Eze,Business,4037.17,2026-04-29,03:41,Kenya,Usa,Mobile Money,6,0,0
+TXN1226,C004,Chidinma Obi,Business,48780.98,2026-03-13,17:19,Nigeria,Myanmar,Wire Transfer,7,0,1
+TXN1433,C005,Emeka Nwosu,Personal,2232.82,2026-04-18,21:06,Ghana,Uk,Wire Transfer,7,0,0
+TXN1213,C010,Sandra Uchenna,Business,25000.0,2026-04-01,01:03,South Africa,Usa,Cash Deposit,12,0,1
+TXN1428,C009,Ibrahim Musa,Personal,5525.56,2026-06-02,16:21,Ghana,Kenya,Mobile Money,4,0,0
+TXN1171,C009,Ibrahim Musa,Personal,7241.4,2026-03-03,09:51,Ghana,Kenya,POS Transfer,6,0,0
+TXN1098,C008,Grace Mensah,Business,7428.61,2026-01-14,06:17,South Africa,Uk,Wire Transfer,1,0,0
+TXN1292,C007,Tunde Adeleke,Personal,4778.59,2026-04-04,03:59,Ghana,Usa,POS Transfer,1,0,0
+TXN1215,C006,Fatima Bello,Business,1637.78,2026-01-12,12:03,Kenya,Nigeria,POS Transfer,4,0,0
+TXN1061,C001,Adewale Okafor,Personal,9890.75,2026-04-01,09:48,Nigeria,Russia,Wire Transfer,18,1,1
+TXN1047,C007,Tunde Adeleke,Personal,5526.17,2026-01-01,16:59,Ghana,Kenya,Wire Transfer,4,0,0
+TXN1032,C003,Mohammed Al-Rashid,Personal,100000.0,2026-06-15,09:29,Nigeria,Nigeria,Wire Transfer,12,0,1
+TXN1267,C008,Grace Mensah,Business,5888.9,2026-06-14,23:31,Kenya,Ghana,POS Transfer,2,0,0
+TXN1327,C005,Emeka Nwosu,Personal,928.33,2026-03-01,13:41,Nigeria,Ghana,Wire Transfer,19,1,1
+TXN1200,C008,Grace Mensah,Business,619.41,2026-05-22,04:39,South Africa,Uk,POS Transfer,5,0,0
+TXN1453,C004,Chidinma Obi,Business,7719.03,2026-01-01,10:22,Kenya,Usa,Mobile Money,5,0,0
+TXN1027,C005,Emeka Nwosu,Personal,4490.57,2026-04-19,22:46,South Africa,Ghana,Mobile Money,2,0,0
+TXN1395,C003,Mohammed Al-Rashid,Personal,6920.42,2026-02-12,06:51,Nigeria,Iran,Wire Transfer,9,0,1
+TXN1230,C004,Chidinma Obi,Business,5139.76,2026-01-13,21:57,Nigeria,Nigeria,Mobile Money,4,0,0
+TXN1260,C001,Adewale Okafor,Personal,412.43,2026-03-10,12:43,Nigeria,Ghana,Cash Deposit,7,0,0
+TXN1378,C004,Chidinma Obi,Business,50000.0,2026-05-31,05:24,Kenya,Ghana,Wire Transfer,7,0,1
+TXN1288,C006,Fatima Bello,Business,4791.07,2026-03-06,07:46,Ghana,Uk,Cash Deposit,1,0,0
+TXN1162,C009,Ibrahim Musa,Personal,20000.0,2026-06-15,05:02,Uk,Uae,Cash Deposit,7,0,1
+TXN1431,C005,Emeka Nwosu,Personal,478.89,2026-05-17,19:03,Nigeria,Nigeria,Wire Transfer,1,0,0
+TXN1138,C007,Tunde Adeleke,Personal,9453.05,2026-04-26,07:26,Nigeria,Russia,Wire Transfer,11,1,1
+TXN1062,C009,Ibrahim Musa,Personal,24612.62,2026-06-04,07:31,Nigeria,Iran,Wire Transfer,9,1,1
+TXN1135,C001,Adewale Okafor,Personal,5520.17,2026-01-16,15:54,South Africa,Uk,Wire Transfer,1,0,0
+TXN1128,C006,Fatima Bello,Business,7824.96,2026-01-26,21:23,Kenya,Nigeria,Mobile Money,4,0,0
+TXN1484,C007,Tunde Adeleke,Personal,4314.4,2026-04-12,21:01,Ghana,Uk,Mobile Money,7,0,0
+TXN1008,C006,Fatima Bello,Business,9312.3,2026-01-15,07:52,Nigeria,Uae,Wire Transfer,9,0,1
+TXN1326,C005,Emeka Nwosu,Personal,2078.08,2026-02-10,08:05,Kenya,Ghana,POS Transfer,1,0,0
+TXN1471,C003,Mohammed Al-Rashid,Personal,15000.0,2026-02-11,18:54,Uk,Usa,Wire Transfer,7,0,1
+TXN1064,C002,Ngozi Eze,Business,1535.66,2026-06-14,13:08,Kenya,Uk,Cash Deposit,3,0,0
+TXN1014,C005,Emeka Nwosu,Personal,6977.1,2026-05-09,05:32,Kenya,Usa,Cash Deposit,5,0,0
+TXN1156,C003,Mohammed Al-Rashid,Personal,10000.0,2026-03-02,03:09,Uae,Ghana,Wire Transfer,6,0,1
+TXN1040,C004,Chidinma Obi,Business,7010.23,2026-01-27,11:49,Ghana,Ghana,Cash Deposit,7,0,0
+TXN1379,C010,Sandra Uchenna,Business,19319.76,2026-04-11,18:02,Nigeria,Unknown,Wire Transfer,4,1,1
+TXN1467,C009,Ibrahim Musa,Personal,9377.77,2026-03-15,22:42,Nigeria,Uae,Wire Transfer,13,0,1
+TXN1409,C005,Emeka Nwosu,Personal,30751.61,2026-01-08,12:03,Nigeria,North Korea,Wire Transfer,6,0,1
+TXN1216,C009,Ibrahim Musa,Personal,1116.44,2026-03-13,19:43,Nigeria,Uk,Mobile Money,3,0,0
+TXN1279,C002,Ngozi Eze,Business,9432.72,2026-05-09,23:22,Nigeria,Ghana,Wire Transfer,13,1,1
+TXN1441,C007,Tunde Adeleke,Personal,9849.82,2026-04-27,08:53,Nigeria,Russia,Wire Transfer,20,1,1
+TXN1437,C002,Ngozi Eze,Business,7247.76,2026-05-11,02:46,Ghana,Uk,Mobile Money,3,0,0
+TXN1337,C003,Mohammed Al-Rashid,Personal,9682.26,2026-04-10,18:26,Nigeria,Russia,Wire Transfer,11,1,1
+TXN1236,C003,Mohammed Al-Rashid,Personal,4585.47,2026-01-04,23:21,Ghana,Ghana,POS Transfer,5,0,0
+TXN1207,C008,Grace Mensah,Business,5722.905000000001,2026-06-10,17:18,Ghana,Uk,POS Transfer,3,0,0
+TXN1212,C008,Grace Mensah,Business,2269.59,2026-03-20,15:01,Nigeria,Uk,Cash Deposit,15,1,1
+TXN1295,C010,Sandra Uchenna,Business,6970.11,2026-04-13,17:32,South Africa,Usa,Mobile Money,1,0,0
+TXN1464,C009,Ibrahim Musa,Personal,3516.14,2026-01-28,00:24,Nigeria,Ghana,Cash Deposit,16,1,1
+TXN1251,C003,Mohammed Al-Rashid,Personal,6147.37,2026-03-12,06:59,Nigeria,Uk,Wire Transfer,5,0,0
+TXN1496,C009,Ibrahim Musa,Personal,3829.62,2026-03-08,17:57,Ghana,Kenya,Cash Deposit,4,0,0
+TXN1465,C005,Emeka Nwosu,Personal,9776.51,2026-03-06,04:53,Nigeria,Ghana,Wire Transfer,8,1,1
+TXN1303,C009,Ibrahim Musa,Personal,9425.94,2026-02-14,17:10,Nigeria,Russia,Wire Transfer,13,1,1
+TXN1350,C002,Ngozi Eze,Business,2685.68,2026-04-30,09:49,South Africa,Nigeria,Cash Deposit,3,0,0
+TXN1269,C007,Tunde Adeleke,Personal,9149.52,2026-02-05,20:14,Nigeria,Ghana,Wire Transfer,15,1,1
+TXN1201,C007,Tunde Adeleke,Personal,5174.47,2026-05-28,02:08,South Africa,Uk,Mobile Money,6,0,0
+TXN1161,C009,Ibrahim Musa,Personal,4546.07,2026-02-08,01:28,Nigeria,Kenya,Wire Transfer,23,1,1
+TXN1043,C004,Chidinma Obi,Business,9278.32,2026-01-07,21:12,Nigeria,Iran,Wire Transfer,14,1,1
+TXN1217,C009,Ibrahim Musa,Personal,3270.96,2026-04-04,04:12,Nigeria,Nigeria,Cash Deposit,1,0,0
+TXN1401,C007,Tunde Adeleke,Personal,9470.47,2026-03-26,22:15,Nigeria,Uae,Wire Transfer,13,0,1
+TXN1190,C009,Ibrahim Musa,Personal,3474.14,2026-03-17,10:06,Nigeria,Kenya,POS Transfer,19,1,1
+TXN1309,C006,Fatima Bello,Business,1189.15,2026-02-06,16:24,South Africa,Uk,POS Transfer,2,0,0
+TXN1259,C004,Chidinma Obi,Business,6792.35,2026-03-26,20:05,Nigeria,Usa,Cash Deposit,6,0,0
+TXN1105,C008,Grace Mensah,Business,5250.95,2026-04-08,12:42,Ghana,Uk,Cash Deposit,1,0,0
+TXN1053,C008,Grace Mensah,Business,5075.15,2026-06-06,02:29,Ghana,Uk,POS Transfer,4,0,0
+TXN1389,C002,Ngozi Eze,Business,7818.76,2026-01-07,06:10,South Africa,Nigeria,POS Transfer,3,0,0
+TXN1001,C001,Adewale Okafor,Personal,32090.84,2026-01-08,02:13,Nigeria,North Korea,Wire Transfer,9,0,1
+TXN1448,C006,Fatima Bello,Business,9220.48,2026-03-03,10:17,Nigeria,Uk,Wire Transfer,14,1,1
+TXN1490,C002,Ngozi Eze,Business,2610.51,2026-03-14,19:04,South Africa,Kenya,Mobile Money,5,0,0
+TXN1049,C006,Fatima Bello,Business,1615.54,2026-04-14,22:18,South Africa,Ghana,Mobile Money,5,0,0
+TXN1419,C004,Chidinma Obi,Business,3421.73,2026-04-01,07:47,Kenya,Kenya,Mobile Money,3,0,0
+TXN1080,C004,Chidinma Obi,Business,25000.0,2026-02-25,23:30,South Africa,Uae,Wire Transfer,9,0,1
+TXN1205,C009,Ibrahim Musa,Personal,1318.13,2026-06-14,05:37,Kenya,Usa,Wire Transfer,1,0,0
+TXN1034,C003,Mohammed Al-Rashid,Personal,100000.0,2026-04-23,17:45,Usa,Uae,Cash Deposit,5,0,1
+TXN1430,C010,Sandra Uchenna,Business,9649.89,2026-05-10,05:07,Nigeria,Iran,Wire Transfer,16,1,1
+TXN1263,C007,Tunde Adeleke,Personal,9261.3,2026-04-30,17:41,Nigeria,Russia,Wire Transfer,17,1,1
+TXN1366,C004,Chidinma Obi,Business,1274.19,2026-02-17,08:17,Ghana,Kenya,POS Transfer,4,0,0
+TXN1091,C005,Emeka Nwosu,Personal,2380.02,2026-06-02,23:52,Nigeria,Uk,Mobile Money,6,0,0
+TXN1339,C009,Ibrahim Musa,Personal,5160.24,2026-04-17,13:44,Ghana,Kenya,Mobile Money,1,0,0
+TXN1481,C009,Ibrahim Musa,Personal,16639.16,2026-01-19,18:52,Nigeria,Russia,Wire Transfer,10,1,1
+TXN1052,C002,Ngozi Eze,Business,5722.905000000001,2026-03-02,21:19,Nigeria,Iran,Wire Transfer,3,0,1
+TXN1345,C008,Grace Mensah,Business,9850.77,2026-04-27,16:23,Nigeria,Ghana,Wire Transfer,13,0,1
+TXN1264,C002,Ngozi Eze,Business,5722.905000000001,2026-05-01,10:58,Nigeria,Iran,Wire Transfer,6,0,1
+TXN1241,C003,Mohammed Al-Rashid,Personal,4885.34,2026-05-03,04:29,South Africa,Usa,Cash Deposit,4,0,0
+TXN1013,C002,Ngozi Eze,Business,981.26,2026-05-18,08:49,South Africa,Ghana,Wire Transfer,4,0,0
+TXN1315,C008,Grace Mensah,Business,4235.32,2026-05-20,06:27,Nigeria,South Africa,Mobile Money,15,1,1
+TXN1088,C009,Ibrahim Musa,Personal,5546.03,2026-01-20,05:00,South Africa,Kenya,Cash Deposit,1,0,0
+TXN1387,C005,Emeka Nwosu,Personal,9566.05,2026-03-18,07:06,Nigeria,Uae,Wire Transfer,10,0,1
+TXN1273,C007,Tunde Adeleke,Personal,2021.34,2026-01-21,11:25,Ghana,Kenya,Wire Transfer,6,0,0
+TXN1166,C005,Emeka Nwosu,Personal,6524.16,2026-05-24,12:41,Nigeria,Uk,Mobile Money,5,0,0
+TXN1328,C003,Mohammed Al-Rashid,Personal,173.37,2026-06-01,07:33,Kenya,Nigeria,POS Transfer,7,0,0
+TXN1134,C009,Ibrahim Musa,Personal,7568.78,2026-06-01,03:28,Nigeria,Unknown,POS Transfer,3,0,0
+TXN1306,C006,Fatima Bello,Business,3518.16,2026-03-25,06:29,Nigeria,Uk,Mobile Money,20,1,1
+TXN1488,C004,Chidinma Obi,Business,6832.78,2026-01-30,05:42,South Africa,Usa,Mobile Money,1,0,0
+TXN1319,C009,Ibrahim Musa,Personal,7358.27,2026-01-25,04:48,Kenya,Ghana,Cash Deposit,6,0,0
+TXN1243,C009,Ibrahim Musa,Personal,1399.84,2026-05-10,06:36,South Africa,Nigeria,Cash Deposit,6,0,0
+TXN1054,C004,Chidinma Obi,Business,9743.45,2026-02-07,20:44,Nigeria,Ghana,Wire Transfer,14,0,1
+TXN1363,C006,Fatima Bello,Business,2144.68,2026-06-11,20:05,Nigeria,Nigeria,Cash Deposit,1,0,0
+TXN1050,C007,Tunde Adeleke,Personal,20000.0,2026-05-21,00:19,South Africa,Uae,Cash Deposit,10,0,1
+TXN1497,C010,Sandra Uchenna,Business,815.38,2026-03-16,04:29,Kenya,Usa,Cash Deposit,1,0,0
+TXN1174,C002,Ngozi Eze,Business,1264.05,2026-02-11,08:28,South Africa,Nigeria,POS Transfer,2,0,0
+TXN1445,C001,Adewale Okafor,Personal,1869.48,2026-05-15,23:36,Kenya,Usa,Wire Transfer,5,0,0
+TXN1189,C008,Grace Mensah,Business,5843.94,2026-04-05,16:17,Nigeria,Uk,Cash Deposit,5,0,0
+TXN1459,C009,Ibrahim Musa,Personal,6122.76,2026-04-09,13:38,Kenya,Uk,Mobile Money,3,0,0
+TXN1463,C008,Grace Mensah,Business,5426.52,2026-05-30,18:42,Kenya,Uk,Wire Transfer,7,0,0
+TXN1169,C010,Sandra Uchenna,Business,36178.05,2026-04-07,04:10,Nigeria,North Korea,Wire Transfer,10,0,1
+TXN1058,C005,Emeka Nwosu,Personal,15000.0,2026-04-23,02:45,Kenya,Kenya,Wire Transfer,6,0,1
+TXN1048,C006,Fatima Bello,Business,5786.06,2026-06-09,10:42,Kenya,Usa,POS Transfer,3,0,0
+TXN1344,C005,Emeka Nwosu,Personal,2248.65,2026-01-31,00:21,Nigeria,Kenya,Wire Transfer,6,0,0
+TXN1235,C003,Mohammed Al-Rashid,Personal,10069.1,2026-05-10,14:17,Nigeria,North Korea,Wire Transfer,10,1,1
+TXN1252,C004,Chidinma Obi,Business,3626.88,2026-02-22,02:06,Nigeria,Ghana,Wire Transfer,6,0,0
+TXN1021,C009,Ibrahim Musa,Personal,4359.95,2026-03-02,08:42,South Africa,Ghana,POS Transfer,7,0,0
+TXN1313,C005,Emeka Nwosu,Personal,1428.85,2026-01-09,08:14,South Africa,Usa,POS Transfer,6,0,0
+TXN1160,C008,Grace Mensah,Business,424.08,2026-05-29,17:50,Ghana,Kenya,POS Transfer,5,0,0
+TXN1276,C004,Chidinma Obi,Business,9073.6,2026-05-26,15:17,Nigeria,Uae,Wire Transfer,8,0,1
+TXN1443,C010,Sandra Uchenna,Business,9358.24,2026-04-23,05:39,Nigeria,Iran,Wire Transfer,20,1,1
+TXN1191,C003,Mohammed Al-Rashid,Personal,9861.34,2026-04-24,11:28,Nigeria,Uae,Wire Transfer,14,1,1
+TXN1385,C003,Mohammed Al-Rashid,Personal,2769.81,2026-01-20,17:57,South Africa,Nigeria,Cash Deposit,4,0,0
+TXN1293,C004,Chidinma Obi,Business,6569.83,2026-04-23,09:53,South Africa,Uk,Mobile Money,2,0,0
+TXN1413,C001,Adewale Okafor,Personal,4535.51,2026-05-11,21:53,Kenya,Kenya,Wire Transfer,6,0,0
+TXN1343,C001,Adewale Okafor,Personal,6285.6,2026-02-11,15:22,Kenya,Ghana,Cash Deposit,3,0,0
+TXN1257,C005,Emeka Nwosu,Personal,2003.65,2026-04-07,05:48,Ghana,Kenya,Cash Deposit,7,0,0
+TXN1308,C010,Sandra Uchenna,Business,1030.38,2026-06-01,02:43,Nigeria,Kenya,Cash Deposit,13,1,1
+TXN1149,C009,Ibrahim Musa,Personal,9598.73,2026-03-20,01:14,Nigeria,Iran,Wire Transfer,13,1,1
+TXN1130,C004,Chidinma Obi,Business,9757.51,2026-02-02,18:13,Nigeria,Ghana,Wire Transfer,11,0,1
+TXN1151,C003,Mohammed Al-Rashid,Personal,4052.07,2026-02-03,12:34,Kenya,Nigeria,Wire Transfer,4,0,0
+TXN1359,C005,Emeka Nwosu,Personal,1209.27,2026-04-29,08:54,Nigeria,Usa,Wire Transfer,16,1,1
+TXN1099,C010,Sandra Uchenna,Business,5000.0,2026-03-03,22:10,Uae,Uk,Wire Transfer,6,0,1
+TXN1372,C006,Fatima Bello,Business,7585.71,2026-06-01,00:45,Ghana,Usa,POS Transfer,2,0,0
+TXN1087,C010,Sandra Uchenna,Business,34719.27,2026-01-26,06:40,Nigeria,North Korea,Wire Transfer,6,0,1
+TXN1458,C010,Sandra Uchenna,Business,2243.33,2026-02-14,23:52,Nigeria,Uae,Mobile Money,21,1,1
+TXN1330,C006,Fatima Bello,Business,9812.55,2026-04-05,09:08,Nigeria,North Korea,Wire Transfer,20,1,1
+TXN1214,C009,Ibrahim Musa,Personal,1690.13,2026-01-03,03:27,Nigeria,Kenya,POS Transfer,24,1,1
+TXN1466,C008,Grace Mensah,Business,4538.89,2026-01-27,19:55,Ghana,Usa,Cash Deposit,4,0,0
+TXN1121,C002,Ngozi Eze,Business,5427.81,2026-02-06,07:55,South Africa,Usa,Wire Transfer,3,0,0
+TXN1264,C002,Ngozi Eze,Business,19081.49,2026-05-01,10:58,Nigeria,Iran,Wire Transfer,6,0,1
+TXN1020,C001,Adewale Okafor,Personal,5722.905000000001,2026-01-19,22:40,Nigeria,Ghana,Wire Transfer,13,0,1
+TXN1188,C002,Ngozi Eze,Business,3573.92,2026-04-05,13:56,South Africa,Kenya,POS Transfer,2,0,0
+TXN1071,C010,Sandra Uchenna,Business,3027.51,2026-01-11,11:34,Kenya,Nigeria,POS Transfer,7,0,0
+TXN1106,C009,Ibrahim Musa,Personal,4302.68,2026-06-01,10:55,Nigeria,Nigeria,POS Transfer,20,1,1
+TXN1270,C001,Adewale Okafor,Personal,7310.74,2026-06-08,20:42,South Africa,Nigeria,POS Transfer,1,0,0
+TXN1348,C007,Tunde Adeleke,Personal,5790.27,2026-02-27,10:15,Kenya,Nigeria,Mobile Money,5,0,0
+TXN1435,C005,Emeka Nwosu,Personal,2433.27,2026-05-14,06:22,Nigeria,Usa,Cash Deposit,4,0,0
+TXN1102,C002,Ngozi Eze,Business,4111.13,2026-03-12,13:21,Nigeria,Kenya,Mobile Money,6,0,0
